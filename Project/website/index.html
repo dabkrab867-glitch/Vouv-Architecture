@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>КАМЕННАЯ ЛЕТОПИСЬ — Атлас башенной архитектуры Ингушетии</title>
+  <meta name="description" content="Интерактивный архитектурно-исторический атлас средневековых башен Джейрахского и Ассинского ущелий Ингушетии.">
+  <meta property="og:title" content="КАМЕННАЯ ЛЕТОПИСЬ — Атлас башен Ингушетии">
+  <meta property="og:description" content="Инженерный разрез боевой башни, топографический атлас комплексов и каталог петроглифов.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231C1B19'/%3E%3Cpath d='M16 4L11 10H21L16 4ZM12 10L10 28H22L20 10H12Z' fill='%23D4A373'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">КАМЕННАЯ ЛЕТОПИСЬ</a>
+      <nav class="nav">
+        <a href="#blueprint">01. Чертеж</a>
+        <a href="#atlas">02. Атлас</a>
+        <a href="#petroglyphs">03. Петроглифы</a>
+        <a href="#sources">04. Источники</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">42°49′ с. ш. 44°40′ в. д. · ДЖЕЙРАХСКОЕ И АССИНСКОЕ УЩЕЛЬЯ</p>
+        <h1>Атлас башенной архитектуры Ингушетии</h1>
+        <p class="lead">Инженерный разбор средневековых боевых и жилых башен, география горных комплексов и каталог наскальных знаков-петроглифов.</p>
+        <div class="metrics">
+          <div class="metric">
+            <span class="metric-val">до 30 м</span>
+            <span class="metric-label">Высота боевых башен (воув)</span>
+          </div>
+          <div class="metric">
+            <span class="metric-val">365 дней</span>
+            <span class="metric-label">Традиционный срок постройки</span>
+          </div>
+          <div class="metric">
+            <span class="metric-val">XVI–XVII вв.</span>
+            <span class="metric-label">Расцвет башенного зодчества</span>
+          </div>
+          <div class="metric">
+            <span class="metric-val">10–12°</span>
+            <span class="metric-label">Угол сужения стен кверху</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01. Интерактивный чертеж -->
+    <section id="blueprint" class="section section-dark">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-num">01 / ИНЖЕНЕРИЯ</span>
+            <h2>Конструкция башни в разрезе</h2>
+          </div>
+          <div class="tabs" id="tower-tabs">
+            <button class="tab active" data-type="vouv">Боевая (Воув)</button>
+            <button class="tab" data-type="semi">Полубоевая</button>
+            <button class="tab" data-type="gala">Жилая (ГIала)</button>
+          </div>
+        </div>
+
+        <div class="blueprint-grid">
+          <div class="blueprint-canvas">
+            <svg viewBox="0 0 320 420" class="tower-svg" id="tower-svg" aria-label="Схема башни в разрезе">
+              <!-- Сетка -->
+              <defs>
+                <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+                  <path d="M 20 0 L 0 0 0 20" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+                </pattern>
+              </defs>
+              <rect width="320" height="420" fill="url(#grid)"/>
+
+              <!-- Силуэт боевой башни -->
+              <g id="tower-shape">
+                <!-- Пирамидальная кровля -->
+                <polygon points="160,30 112,95 208,95" fill="none" stroke="#D4A373" stroke-width="2"/>
+                <line x1="145" y1="50" x2="175" y2="50" stroke="#D4A373" stroke-width="1" opacity="0.6"/>
+                <line x1="130" y1="72" x2="190" y2="72" stroke="#D4A373" stroke-width="1" opacity="0.6"/>
+                <!-- Основной ствол -->
+                <polygon points="112,95 208,95 228,370 92,370" fill="rgba(212,163,115,0.05)" stroke="#E6E2D8" stroke-width="2"/>
+                <!-- Перекрытия этажей -->
+                <line x1="108" y1="150" x2="212" y2="150" stroke="#E6E2D8" stroke-width="1" stroke-dasharray="4 4"/>
+                <line x1="104" y1="210" x2="216" y2="210" stroke="#E6E2D8" stroke-width="1" stroke-dasharray="4 4"/>
+                <line x1="100" y1="270" x2="220" y2="270" stroke="#E6E2D8" stroke-width="1" stroke-dasharray="4 4"/>
+                <line x1="96" y1="320" x2="224" y2="320" stroke="#E6E2D8" stroke-width="1" stroke-dasharray="4 4"/>
+                <!-- Машикули -->
+                <rect x="98" y="108" width="14" height="22" fill="#1C1B19" stroke="#D4A373" stroke-width="1.5"/>
+                <rect x="208" y="108" width="14" height="22" fill="#1C1B19" stroke="#D4A373" stroke-width="1.5"/>
+                <!-- Вход на 2 этаже -->
+                <path d="M 148 320 L 148 286 A 12 12 0 0 1 172 286 L 172 320 Z" fill="#1C1B19" stroke="#D4A373" stroke-width="1.5"/>
+                <!-- Скальное основание -->
+                <path d="M 50 370 L 270 370 L 290 395 L 30 395 Z" fill="rgba(255,255,255,0.08)" stroke="#8C8981" stroke-width="1.5"/>
+              </g>
+
+              <!-- Интерактивные узлы -->
+              <g class="bp-node active" data-node="roof" tabindex="0" role="button" aria-label="Кровля">
+                <circle cx="160" cy="60" r="20" fill="transparent"/>
+                <circle cx="160" cy="60" r="7" class="node-dot"/>
+              </g>
+              <g class="bp-node" data-node="machicolation" tabindex="0" role="button" aria-label="Машикули">
+                <circle cx="215" cy="119" r="20" fill="transparent"/>
+                <circle cx="215" cy="119" r="7" class="node-dot"/>
+              </g>
+              <g class="bp-node" data-node="vault" tabindex="0" role="button" aria-label="Ложный свод">
+                <circle cx="160" cy="150" r="20" fill="transparent"/>
+                <circle cx="160" cy="150" r="7" class="node-dot"/>
+              </g>
+              <g class="bp-node" data-node="walls" tabindex="0" role="button" aria-label="Сужающиеся стены">
+                <circle cx="102" cy="235" r="20" fill="transparent"/>
+                <circle cx="102" cy="235" r="7" class="node-dot"/>
+              </g>
+              <g class="bp-node" data-node="entrance" tabindex="0" role="button" aria-label="Вход на 2-м этаже">
+                <circle cx="160" cy="295" r="20" fill="transparent"/>
+                <circle cx="160" cy="295" r="7" class="node-dot"/>
+              </g>
+              <g class="bp-node" data-node="foundation" tabindex="0" role="button" aria-label="Скальное основание">
+                <circle cx="160" cy="375" r="20" fill="transparent"/>
+                <circle cx="160" cy="375" r="7" class="node-dot"/>
+              </g>
+            </svg>
+          </div>
+
+          <div class="blueprint-info">
+            <div class="type-summary" id="type-summary">
+              <strong>Боевая башня (Воув):</strong> 5–6 этажей, высота 20–30 м, квадратное основание 5×5 м. Предназначалась для обороны и сигнальной связи.
+            </div>
+            <div class="node-card" id="node-card">
+              <span class="tag" id="node-tag">УЗЕЛ 01 · ВЕРХНИЙ ЯРУС</span>
+              <h3 id="node-title">Пирамидально-ступенчатая кровля</h3>
+              <p id="node-desc">Складывалась из 12–13 рядов сланцевых плит, нависающих друг над другом, и венчалась конусообразным замковым камнем (цIув). Такая форма защищала кладку от осадков и не позволяла поджечь крышу.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02. Топографический атлас -->
+    <section id="atlas" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-num">02 / ГЕОГРАФИЯ</span>
+            <h2>Топографический атлас комплексов</h2>
+          </div>
+          <p class="hint">Нажмите на точку на карте или выберите комплекс из списка</p>
+        </div>
+
+        <div class="atlas-grid">
+          <div class="map-box">
+            <svg viewBox="0 0 600 380" class="atlas-svg" aria-label="Карта ущелий Ингушетии">
+              <!-- Изолинии рельефа -->
+              <path d="M 20 80 Q 150 40, 300 90 T 580 60" fill="none" stroke="#DDD6C7" stroke-width="1"/>
+              <path d="M 10 170 Q 180 120, 320 180 T 590 150" fill="none" stroke="#DDD6C7" stroke-width="1"/>
+              <path d="M 30 270 Q 200 230, 360 280 T 580 260" fill="none" stroke="#DDD6C7" stroke-width="1"/>
+              <!-- Реки Асса и Армхи -->
+              <path d="M 40 240 Q 140 210, 240 235 T 420 190 T 570 110" fill="none" stroke="#8FA8B8" stroke-width="3" opacity="0.7"/>
+              <text x="480" y="135" class="map-river">р. Асса</text>
+              <text x="65" y="260" class="map-river">р. Армхи</text>
+
+              <!-- 6 кликабельных комплексов -->
+              <g class="map-point active" data-id="vovnushki" tabindex="0" role="button" aria-label="Вовнушки">
+                <circle cx="485" cy="245" r="22" fill="transparent"/>
+                <circle cx="485" cy="245" r="7" class="point-dot"/>
+                <text x="485" y="270" text-anchor="middle" class="point-label">Вовнушки</text>
+              </g>
+              <g class="map-point" data-id="egikal" tabindex="0" role="button" aria-label="Эгикал">
+                <circle cx="310" cy="185" r="22" fill="transparent"/>
+                <circle cx="310" cy="185" r="7" class="point-dot"/>
+                <text x="310" y="168" text-anchor="middle" class="point-label">Эгикал</text>
+              </g>
+              <g class="map-point" data-id="erzi" tabindex="0" role="button" aria-label="Эрзи">
+                <circle cx="115" cy="205" r="22" fill="transparent"/>
+                <circle cx="115" cy="205" r="7" class="point-dot"/>
+                <text x="115" y="188" text-anchor="middle" class="point-label">Эрзи</text>
+              </g>
+              <g class="map-point" data-id="targim" tabindex="0" role="button" aria-label="Таргим">
+                <circle cx="365" cy="210" r="22" fill="transparent"/>
+                <circle cx="365" cy="210" r="7" class="point-dot"/>
+                <text x="365" y="235" text-anchor="middle" class="point-label">Таргим</text>
+              </g>
+              <g class="map-point" data-id="pyaling" tabindex="0" role="button" aria-label="Пялинг">
+                <circle cx="425" cy="295" r="22" fill="transparent"/>
+                <circle cx="425" cy="295" r="7" class="point-dot"/>
+                <text x="425" y="320" text-anchor="middle" class="point-label">Пялинг</text>
+              </g>
+              <g class="map-point" data-id="khamkhi" tabindex="0" role="button" aria-label="Хамхи">
+                <circle cx="330" cy="255" r="22" fill="transparent"/>
+                <circle cx="330" cy="255" r="7" class="point-dot"/>
+                <text x="330" y="280" text-anchor="middle" class="point-label">Хамхи</text>
+              </g>
+            </svg>
+          </div>
+
+          <div class="atlas-card">
+            <div class="complex-pills" id="complex-pills">
+              <button class="pill active" data-id="vovnushki">Вовнушки</button>
+              <button class="pill" data-id="egikal">Эгикал</button>
+              <button class="pill" data-id="erzi">Эрзи</button>
+              <button class="pill" data-id="targim">Таргим</button>
+              <button class="pill" data-id="pyaling">Пялинг</button>
+              <button class="pill" data-id="khamkhi">Хамхи</button>
+            </div>
+            <span class="tag" id="cx-coords">42°47′55″ с. ш. 45°03′43″ в. д.</span>
+            <h3 id="cx-title">Вовнушки</h3>
+            <p class="cx-sub" id="cx-sub">Ущелье реки Гулой-Хи · Позднее Средневековье</p>
+            <p id="cx-desc">Два отдельных замковых комплекса на вершинах отвесных сланцевых скал, которые в древности соединялись подвесным мостом. Служили сторожевым форпостом на ответвлении торгового пути.</p>
+            <div class="cx-stats">
+              <div><span>Высота н.у.м.</span><strong id="cx-alt">~1 450 м</strong></div>
+              <div><span>Сохранность</span><strong id="cx-status">3 боевые башни</strong></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03. Каталог петроглифов -->
+    <section id="petroglyphs" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-num">03 / ЭПИГРАФИКА</span>
+            <h2>Каталог петроглифов</h2>
+            <p class="hint">Знаки на камнях башен не являются письменностью — это обереги, родовые тамги и метки мастеров. Приведённые ниже значения основаны на гипотезах исследователей.</p>
+          </div>
+          <div class="tabs" id="glyph-filters">
+            <button class="tab active" data-cat="all">Все</button>
+            <button class="tab" data-cat="solar">Солярные</button>
+            <button class="tab" data-cat="clan">Тамги и обереги</button>
+            <button class="tab" data-cat="zoomorphic">Фигурные</button>
+          </div>
+        </div>
+
+        <div class="glyph-grid" id="glyph-grid"></div>
+      </div>
+    </section>
+
+    <!-- 04. Источники -->
+    <section id="sources" class="section">
+      <div class="container">
+        <span class="section-num">04 / БИБЛИОГРАФИЯ</span>
+        <h2>Научные источники</h2>
+        <ul class="sources-list">
+          <li><strong>Щеблыкин И. П.</strong> Искусство ингушей в памятниках материальной культуры. — Владикавказ, 1928.</li>
+          <li><strong>Крупнов Е. И.</strong> Средневековая Ингушетия. — М.: Наука, 1971.</li>
+          <li><strong>Чахкиев Д. Ю.</strong> Древности горной Ингушетии. — Назрань, 2003–2009.</li>
+          <li><strong>Мужухоев М. Б.</strong> Средневековая материальная культура горной Ингушетии (XIII–XVII вв.). — Грозный, 1977.</li>
+          <li><strong>Мальсагов А. У.</strong> Ингушский фольклор и традиции башенного зодчества. — Нальчик, 1998.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>КАМЕННАЯ ЛЕТОПИСЬ · Архитектурно-исторический веб-атлас башен Ингушетии</p>
+    </div>
+  </footer>
+
+  <!-- Модальное окно петроглифа -->
+  <div class="modal-backdrop" id="modal-backdrop" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" id="modal-close" aria-label="Закрыть">&times;</button>
+      <div class="modal-svg" id="modal-svg"></div>
+      <span class="tag" id="modal-cat"></span>
+      <h3 id="modal-title"></h3>
+      <p id="modal-desc"></p>
+      <p class="modal-place" id="modal-place"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
